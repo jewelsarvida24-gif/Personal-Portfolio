@@ -1,0 +1,36 @@
+/* Extra retro: pixel UI font on desktop, CRT scanlines and a vignette. */
+@media (min-width: 720px) {
+  .title-bar-text,
+  .menubar,
+  .tb,
+  .addr,
+  .panel,
+  .status,
+  .icon,
+  .taskbar,
+  .startmenu,
+  .login-fields,
+  .win button {
+    font-family: 'Pixelated MS Sans Serif', Tahoma, sans-serif;
+    font-smooth: never;
+    -webkit-font-smoothing: none;
+  }
+  .menubar span, .tb, .addr, .panel-body, .tasklink, .status, .taskbar .task, .sm-item { font-size: 11px; }
+  .tb { min-width: 64px; }
+  .icon { font-size: 11px; }
+  .panel h2 { font-size: 11px; }
+  .title-bar-text { font-size: 13px; }
+  .start-btn { font-size: 19px; }
+}
+
+.screen { position: relative; }
+.screen::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(to bottom, rgba(0, 0, 0, 0.07) 0 1px, transparent 1px 3px),
+    radial-gradient(ellipse at center, transparent 62%, rgba(0, 0, 0, 0.28) 100%);
+}

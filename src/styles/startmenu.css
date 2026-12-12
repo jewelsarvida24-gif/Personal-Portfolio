@@ -1,0 +1,82 @@
+/* The menu that opens above the Start button. */
+.startmenu {
+  position: absolute;
+  left: 0;
+  bottom: 100%;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  width: min(380px, 100%);
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #0b3da6;
+  border-radius: 8px 8px 0 0;
+  box-shadow: 2px -2px 8px rgba(0, 0, 0, 0.45);
+}
+
+.sm-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  color: #fff;
+  font-family: var(--title);
+  font-size: 18px;
+  font-weight: 700;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(#1c5fd8, #0a46bf);
+}
+.sm-head img {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border: 2px solid #fff;
+  border-radius: 4px;
+}
+
+.sm-body {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+}
+.sm-left,
+.sm-right {
+  margin: 0;
+  padding: 6px 0;
+  list-style: none;
+}
+.sm-right {
+  background: #d3e5fa;
+  border-left: 1px solid #95bdee;
+}
+
+.sm-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 10px;
+  color: #000;
+  font-size: 13px;
+  text-decoration: none;
+}
+.sm-item:hover,
+.sm-item:focus-visible {
+  background: var(--select);
+  color: #fff;
+}
+
+.sm-foot {
+  display: flex;
+  justify-content: flex-end;
+  padding: 6px 10px;
+  background: linear-gradient(#4a8ae8, #2d66d6);
+}
+.sm-logoff {
+  padding: 3px 8px;
+  color: #fff;
+  font-size: 13px;
+  border-radius: 3px;
+}
+.sm-logoff:hover {
+  background: rgba(255, 255, 255, 0.2);
+}

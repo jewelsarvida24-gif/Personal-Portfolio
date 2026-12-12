@@ -1,0 +1,222 @@
+/* Explorer windows. XP.css supplies the blue title bar, beige frame, buttons, inputs and scrollbars. */
+.win {
+  position: absolute;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  container-type: inline-size;
+  font-family: var(--ui);
+  font-size: 14px;
+}
+.win.max {
+  left: 0 !important;
+  top: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.title-bar {
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.title-bar-text {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  margin-right: 8px;
+  font-family: var(--title);
+  font-size: 14px;
+}
+.title-bar-text span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.win-main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  background: var(--beige);
+}
+
+/* menu bar */
+.menubar {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px 6px;
+  border-bottom: 1px solid #d0cdb9;
+  overflow: hidden;
+  user-select: none;
+}
+.menubar span {
+  padding: 3px 8px;
+  font-size: 14px;
+}
+.menubar img {
+  flex: none;
+  width: 64px;
+  height: 30px;
+  margin-left: auto;
+  object-fit: cover;
+  object-position: 50% 50%;
+  border: 1px solid var(--field-edge);
+}
+
+/* toolbar */
+.toolbar {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  padding: 4px 6px;
+  border-top: 1px solid #fff;
+  border-bottom: 1px solid #d0cdb9;
+  overflow: hidden;
+}
+.tb {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 58px;
+  padding: 3px 8px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  color: #000;
+  font-size: 12px;
+  text-align: center;
+}
+.tb:hover:not(:disabled) {
+  border-color: #8da4cd;
+  background: linear-gradient(#fff, #ece9d8);
+}
+.tb:active:not(:disabled) {
+  background: #d6d2c2;
+}
+.tb:disabled {
+  opacity: 0.45;
+}
+.sep {
+  align-self: stretch;
+  width: 1px;
+  margin: 2px 4px;
+  background: var(--edge);
+  box-shadow: 1px 0 #fff;
+}
+
+/* address bar */
+.addr {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 6px;
+}
+.addr label {
+  color: var(--muted);
+  font-size: 13px;
+}
+.addr .path {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+  padding: 3px 6px;
+  background: #fff;
+  border: 1px solid var(--field-edge);
+  font-size: 13px;
+  line-height: 1.2;
+}
+.addr .path span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* task pane + view */
+.split {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  border-top: 1px solid var(--edge);
+}
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 0 0 190px;
+  padding: 10px;
+  overflow: auto;
+  background: linear-gradient(180deg, #7ba2e7 0%, #6375d6 100%);
+}
+.panel {
+  flex: none;
+  overflow: hidden;
+  border-radius: 6px 6px 0 0;
+}
+.panel h2 {
+  margin: 0;
+  padding: 6px 10px;
+  color: var(--xp-blue);
+  font-size: 12px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #fff 0%, #c6d3f7 100%);
+}
+.panel-body {
+  padding: 8px 10px;
+  background: #d6dff7;
+  font-size: 12px;
+}
+.panel-body ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.panel-body li {
+  margin: 4px 0;
+}
+.panel-body p {
+  margin: 0;
+}
+.tasklink {
+  display: block;
+  padding: 2px 0;
+  color: var(--xp-blue);
+  font-size: 12px;
+  text-align: left;
+}
+.tasklink:hover:not(:disabled) {
+  color: #428eff;
+  text-decoration: underline;
+}
+.tasklink:disabled {
+  opacity: 0.5;
+}
+
+.view {
+  flex: 1;
+  min-width: 0;
+  padding: 18px 20px 32px;
+  overflow: auto;
+  background: #fff;
+  border-left: 1px solid var(--field-edge);
+}
+
+.status {
+  display: flex;
+  gap: 2px;
+  padding: 2px 8px;
+  border-top: 1px solid var(--edge);
+  background: var(--beige);
+  font-size: 12px;
+}
+
+/* narrow windows hide the task pane */
+@container (max-width: 640px) {
+  .side {
+    display: none;
+  }
+}

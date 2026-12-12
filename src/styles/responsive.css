@@ -1,0 +1,48 @@
+/* Phones: windows fill the screen above the taskbar and can't be dragged. */
+@media (max-width: 719px) {
+  .win,
+  .win.max {
+    left: var(--gut) !important;
+    right: var(--gutr) !important;
+    top: 8px !important;
+    bottom: 8px !important;
+    width: auto !important;
+    height: auto !important;
+  }
+  .title-bar {
+    cursor: default;
+  }
+  .title-bar-controls .mx {
+    display: none;
+  }
+  .menubar span {
+    padding: 3px 5px;
+    font-size: 13px;
+  }
+  .menubar img {
+    width: 52px;
+  }
+  .tb {
+    flex: 1;
+    min-width: 0;
+    padding: 3px 2px;
+  }
+  .view {
+    padding: 16px 14px 28px;
+  }
+  .about {
+    grid-template-columns: 1fr;
+  }
+  .kv-row {
+    grid-template-columns: 92px 1fr;
+  }
+  .task {
+    flex: 1 1 0;
+  }
+  .start-btn {
+    padding-right: 16px;
+  }
+  .tray {
+    padding: 0 10px;
+  }
+}

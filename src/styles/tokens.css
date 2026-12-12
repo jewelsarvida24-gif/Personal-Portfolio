@@ -1,0 +1,78 @@
+/* Colors, fonts and base rules shared by everything else. */
+:root {
+  --ui: Tahoma, 'Segoe UI', Verdana, 'Noto Sans', 'DejaVu Sans', sans-serif;
+  --title: 'Trebuchet MS', 'Noto Sans', 'DejaVu Sans', sans-serif;
+  --beige: #ece9d8;
+  --edge: #aca899;
+  --field-edge: #7f9db9;
+  --select: #316ac5;
+  --ink: #000;
+  --muted: #5a5a5a;
+  --link: #0033cc;
+  --xp-blue: #215dc6;
+  --gut: 16px;
+  --gutr: 16px;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #235bd6;
+  color: var(--ink);
+  font-family: var(--ui);
+  font-size: 14px;
+  line-height: 1.45;
+  overflow: hidden;
+}
+
+a {
+  color: var(--link);
+}
+
+button,
+input {
+  font-family: var(--ui);
+  font-size: 13px;
+}
+
+/* A button with no XP styling at all. Used for icons, links and taskbar buttons. */
+.plain {
+  all: unset;
+  box-sizing: border-box;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.plain:focus-visible {
+  outline: 1px dotted currentColor;
+  outline-offset: -2px;
+}
+.plain:disabled {
+  cursor: default;
+}
+
+/* Icon sizes. */
+.ic {
+  display: block;
+  flex: none;
+  width: 1em;
+  height: 1em;
+}
+.s16 { width: 16px; height: 16px; }
+.s24 { width: 24px; height: 24px; }
+.s32 { width: 32px; height: 32px; }
+.s48 { width: 48px; height: 48px; }
+.s72 { width: 72px; height: 72px; }

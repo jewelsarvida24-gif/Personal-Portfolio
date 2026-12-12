@@ -1,0 +1,2 @@
+/* XP.css (Windows XP look) goes in its own low-priority layer, so any rule in this project overrides it. */
+@import 'xp.css/dist/XP.css' layer(xp);

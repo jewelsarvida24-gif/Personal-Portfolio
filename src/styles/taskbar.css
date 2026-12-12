@@ -1,0 +1,87 @@
+/* The blue taskbar: Start button, one button per open window, clock tray. */
+.taskbar {
+  position: relative;
+  z-index: 50;
+  flex: none;
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  height: 40px;
+  background: linear-gradient(
+    to bottom,
+    #1f2f86 0%, #3165c4 3%, #3682e5 6%, #4490e6 10%, #3883e5 12%, #2b71e0 15%, #2663da 18%, #235bd6 20%,
+    #2258d5 23%, #2157d6 38%, #245ddb 54%, #2562df 86%, #245fdc 89%, #2158d4 92%, #1d4ec0 95%, #1941a5 98%
+  );
+}
+
+.start-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 22px 0 12px;
+  color: #fff;
+  font-family: var(--title);
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 700;
+  text-shadow: 1px 1px 2px #1b4d1b;
+  background: linear-gradient(#5db95d 0%, #3d9c3d 15%, #2f8a2f 60%, #3e9d3e 100%);
+  border-radius: 0 12px 12px 0;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.5), 2px 0 3px rgba(0, 0, 0, 0.4);
+}
+.start-btn:hover {
+  filter: brightness(1.08);
+}
+.start-btn[aria-expanded='true'] {
+  filter: brightness(0.9);
+}
+
+.tasks {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px 0;
+  overflow: hidden;
+}
+.task {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 1 170px;
+  min-width: 0;
+  height: 100%;
+  padding: 0 10px;
+  color: #fff;
+  font-size: 13px;
+  background: linear-gradient(#3c81f3, #2a62d9 60%, #1f56cc);
+  border-radius: 3px;
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.35), inset 0 -1px rgba(0, 0, 0, 0.25);
+}
+.task span {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.task[aria-pressed='true'] {
+  background: #1e52b7;
+  box-shadow: inset 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.tray {
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  color: #fff;
+  font-size: 13px;
+  white-space: nowrap;
+  background: linear-gradient(
+    to bottom,
+    #0c59b9 1%, #139ee9 6%, #18b5f2 10%, #139beb 14%, #1290e8 19%, #0d8dea 63%, #0d9ff1 81%, #0f9eed 88%,
+    #119be9 91%, #1392e2 94%, #137ed7 97%, #095bc9 100%
+  );
+  border-left: 1px solid #1042af;
+  box-shadow: inset 1px 0 1px #18bbff;
+}

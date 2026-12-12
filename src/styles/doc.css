@@ -1,0 +1,115 @@
+/* Text pages: about, resume, projects, skills, contact. */
+.doc {
+  max-width: 68ch;
+}
+.doc h2 {
+  margin: 20px 0 6px;
+  color: var(--xp-blue);
+  font-family: var(--title);
+  font-size: 17px;
+  font-weight: 700;
+}
+.doc h2:first-child {
+  margin-top: 0;
+}
+.doc p {
+  margin: 0 0 12px;
+}
+.doc ul {
+  margin: 0 0 12px;
+  padding-left: 20px;
+}
+.doc hr {
+  margin: 18px 0;
+  border: 0;
+  border-top: 1px solid #d0cdb9;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 132px 1fr;
+  gap: 18px;
+  align-items: start;
+  margin-bottom: 8px;
+}
+.about img {
+  width: 132px;
+  height: 132px;
+  object-fit: cover;
+  border: 1px solid var(--field-edge);
+}
+.about p:last-child {
+  margin-bottom: 0;
+}
+
+.kv {
+  margin: 0;
+}
+.kv-row {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 14px;
+  padding: 3px 0;
+}
+.kv dt {
+  color: var(--muted);
+}
+.kv dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.item {
+  padding: 10px 0;
+  border-bottom: 1px dotted var(--edge);
+}
+.item:last-child {
+  border-bottom: 0;
+}
+.item.first {
+  padding-top: 0;
+}
+.item b {
+  display: block;
+  font-size: 15px;
+}
+.item small {
+  color: var(--muted);
+  font-size: 13px;
+}
+.item p,
+.item ul {
+  margin: 6px 0 0;
+}
+.item ul {
+  padding-left: 20px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 0;
+}
+.tag {
+  padding: 1px 9px;
+  background: #e6eefc;
+  border: 1px solid #9db9eb;
+  border-radius: 3px;
+  font-size: 13px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 8px 0;
+}
+.row a {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.row button {
+  min-width: 64px;
+}
